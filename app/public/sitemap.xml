@@ -1,9 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>/</loc>
-    <lastmod>2026-10-25</lastmod>
+    <loc>https://gauravpatel.vercel.app/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://gauravpatel.vercel.app/assets/hero_center.png</image:loc>
+      <image:title>Gaurav Patel — AI/ML and GenAI Developer Portrait</image:title>
+      <image:caption>Portrait of Gaurav Patel, AI/ML Engineer and GenAI Developer based in Ahmedabad, Gujarat, India.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gauravpatel.vercel.app/assets/lifeos.png</image:loc>
+      <image:title>LifeOS — AI Healthcare Platform by Gaurav Patel</image:title>
+      <image:caption>LifeOS AI healthcare platform combining symptom analysis, medical record understanding, and personalized wellness guidance.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gauravpatel.vercel.app/assets/resume_intel.png</image:loc>
+      <image:title>AI Resume Intelligence — NLP Screening Engine by Gaurav Patel</image:title>
+      <image:caption>Full-stack resume screening engine powered by spaCy NER, TF-IDF job role prediction, and PostgreSQL.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://gauravpatel.vercel.app/assets/study_assistant.png</image:loc>
+      <image:title>RAG-Based Study Assistant by Gaurav Patel</image:title>
+      <image:caption>Local privacy-preserving RAG study assistant built with Python, Ollama, Qwen3, and Sentence Transformers.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gauravpatel.vercel.app/assets/Gaurav_Resume.pdf</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

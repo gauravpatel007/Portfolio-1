@@ -15,6 +15,9 @@ export default function Projects() {
       desc: 'An AI healthcare platform covering symptom analysis, medical record understanding, personalized fitness and nutrition recommendations, medication management, and health tracking.',
       tech: ['GenAI', 'NLP', 'Health Intelligence', 'Python'],
       img: '/assets/lifeos.png',
+      width: 1024,
+      height: 640,
+      alt: 'LifeOS AI healthcare platform screenshot built by Gaurav Patel with Generative AI, NLP, and Python',
       github: 'https://github.com/gauravpatel007/Healthcare-Ai-Mobile',
       demo: 'http://16.171.242.175/',
       imageLeft: true,
@@ -27,6 +30,9 @@ export default function Projects() {
       desc: 'A full-stack resume screening platform where candidates upload PDF resumes and recruiters search and rank candidates by job role and skills with spaCy NER and a weighted 100-point algorithm.',
       tech: ['Python', 'spaCy', 'React', 'PostgreSQL', 'NLP'],
       img: '/assets/resume_intel.png',
+      width: 1024,
+      height: 484,
+      alt: 'AI Resume Intelligence full-stack NLP screening engine built by Gaurav Patel with Python, spaCy, React, and PostgreSQL',
       github: 'https://github.com/gauravpatel007/Ai-Resume-Intelligence',
       demo: null,
       imageLeft: false,
@@ -39,6 +45,9 @@ export default function Projects() {
       desc: 'A locally running, privacy-preserving study assistant enabling users to upload PDF documents and ask questions grounded in content with Ollama, Qwen3, and Sentence Transformers without paid APIs.',
       tech: ['Python', 'RAG', 'Ollama', 'Qwen3', 'Embeddings'],
       img: '/assets/study_assistant.png',
+      width: 1024,
+      height: 537,
+      alt: 'RAG-Based Study Assistant interface built by Gaurav Patel with Python, Ollama, Qwen3, and Sentence Transformers',
       github: 'https://github.com/gauravpatel007/RAG-Based-Study-assistant',
       demo: null,
       imageLeft: true,
@@ -51,6 +60,9 @@ export default function Projects() {
       desc: 'Autonomous multi-agent task execution and semantic retrieval pipelines built with LangGraph, vector databases, and custom reasoning loops for intelligent code and data extraction.',
       tech: ['LangGraph', 'Agentic AI', 'Vector DB', 'PyTorch'],
       img: '/assets/expense.jpg',
+      width: 1000,
+      height: 1600,
+      alt: 'Agentic Pulse multi-agent workflow studio by Gaurav Patel using LangGraph and vector databases',
       github: 'https://github.com/gauravpatel007',
       demo: null,
       imageLeft: false,
@@ -60,6 +72,7 @@ export default function Projects() {
 
   return (
     <section id="project" ref={containerRef} className="py-24 md:py-32 px-6 md:px-16 max-w-7xl mx-auto space-y-32">
+      <h2 className="sr-only">Selected AI, GenAI, and NLP Projects by Gaurav Patel</h2>
       {projects
         .filter((proj) => !proj.hidden)
         .map((proj) => {
@@ -71,7 +84,10 @@ export default function Projects() {
             >
               <img
                 src={proj.img}
-                alt={`${proj.sans1} ${proj.italic} ${proj.sans2}`}
+                alt={proj.alt}
+                width={proj.width}
+                height={proj.height}
+                decoding="async"
                 className="w-full h-auto block object-contain rounded-xl transition-transform duration-700 ease-out group-hover:scale-[1.02]"
                 loading="lazy"
               />
@@ -115,7 +131,8 @@ export default function Projects() {
                 <a
                   href={proj.demo}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
+                  aria-label={`Open live demo for ${proj.sans1} ${proj.italic} ${proj.sans2}`}
                   className="px-6 py-2.5 rounded-full bg-white text-black font-medium text-xs md:text-sm tracking-wide hover:bg-gray-200 transition-colors flex items-center gap-2 cursor-pointer shadow-lg"
                 >
                   <span>Live Demo</span>
@@ -126,7 +143,8 @@ export default function Projects() {
               <a
                 href={proj.github}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
+                aria-label={`View ${proj.sans1} ${proj.italic} ${proj.sans2} source code on GitHub`}
                 className="px-6 py-2.5 rounded-full border border-white/20 text-white font-medium text-xs md:text-sm tracking-wide hover:border-white/50 hover:bg-white/[0.05] transition-all flex items-center gap-2 cursor-pointer"
               >
                 <span>GitHub</span>

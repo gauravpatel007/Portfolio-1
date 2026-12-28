@@ -48,13 +48,14 @@ export default function Navbar({ brandName = 'GAURAV B PATEL', activeSection = '
           <a
             href="#home"
             onClick={() => handleLinkClick('home')}
+            aria-label="Gaurav Patel — Home"
             className="text-white font-bold tracking-wider text-base md:text-lg uppercase hover:opacity-80 transition-opacity"
           >
             {brandName}
           </a>
 
           {/* Desktop Nav */}
-          <nav className="hidden md:flex items-center gap-8">
+          <nav aria-label="Primary navigation" className="hidden md:flex items-center gap-8">
             {navItems.map((item) => {
               const isActive = activeSection === item.id;
               return (

@@ -24,6 +24,8 @@ export default function Contact({ profileData }) {
         loop
         muted
         playsInline
+        preload="metadata"
+        aria-hidden="true"
         className="absolute inset-0 w-full h-full object-cover pointer-events-none"
       />
       {/* Dark overlay for contrast */}
@@ -59,7 +61,8 @@ export default function Contact({ profileData }) {
               <a
                 href="https://wa.me/919725259773"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
+                aria-label="Message Gaurav Patel on WhatsApp"
                 className="group relative px-7 py-3.5 rounded-full bg-white text-black font-semibold text-xs md:text-sm tracking-wide shadow-[0_4px_20px_rgba(255,255,255,0.15)] hover:shadow-[0_8px_30px_rgba(255,255,255,0.35)] hover:scale-[1.04] active:scale-[0.98] transition-all duration-300 ease-out flex items-center justify-center gap-3 cursor-pointer overflow-hidden border border-white"
               >
                 {/* Subtle sheen layer */}
@@ -148,8 +151,8 @@ export default function Contact({ profileData }) {
                   <a
                     href={profileData.personal.links.linkedin}
                     target="_blank"
-                    rel="noreferrer"
-                    aria-label="LinkedIn Profile"
+                    rel="me noopener noreferrer"
+                    aria-label="Gaurav Patel on LinkedIn"
                     className="w-12 h-12 rounded-full border border-white/10 bg-white/[0.05] flex items-center justify-center hover:bg-white hover:text-black transition-all"
                   >
                     <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
@@ -161,8 +164,8 @@ export default function Contact({ profileData }) {
                   <a
                     href={profileData.personal.links.github}
                     target="_blank"
-                    rel="noreferrer"
-                    aria-label="GitHub Profile"
+                    rel="me noopener noreferrer"
+                    aria-label="Gaurav Patel on GitHub"
                     className="w-12 h-12 rounded-full border border-white/10 bg-white/[0.05] flex items-center justify-center hover:bg-white hover:text-black transition-all"
                   >
                     <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
@@ -178,11 +181,28 @@ export default function Contact({ profileData }) {
         {/* Footer Bar */}
         <footer className="border-t border-white/[0.08] pt-6 mt-12 md:mt-16 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-500">
           <p>© 2026 {profileData.personal.name}. All rights reserved.</p>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center justify-center gap-6">
             <a href="#home" className="hover:text-white transition-colors">Home</a>
             <a href="#about" className="hover:text-white transition-colors">About</a>
             <a href="#service" className="hover:text-white transition-colors">Services</a>
             <a href="#project" className="hover:text-white transition-colors">Projects</a>
+            <span className="text-gray-700">|</span>
+            <a
+              href={profileData.personal.links.linkedin}
+              target="_blank"
+              rel="me noopener noreferrer"
+              className="hover:text-white transition-colors"
+            >
+              LinkedIn
+            </a>
+            <a
+              href={profileData.personal.links.github}
+              target="_blank"
+              rel="me noopener noreferrer"
+              className="hover:text-white transition-colors"
+            >
+              GitHub
+            </a>
             <span className="text-gray-700">|</span>
             <span className="hover:text-white cursor-pointer transition-colors">Privacy policy</span>
             <span className="hover:text-white cursor-pointer transition-colors">Terms</span>

@@ -380,6 +380,7 @@ export default function BreakoutGame() {
   return (
     <section ref={sectionRef} id="play" className="py-24 md:py-32 px-4 md:px-16 bg-[#050505] text-white">
       <div className="mx-auto max-w-5xl">
+        <h2 className="sr-only">Interactive Code Breakout Game</h2>
         <p className="text-center text-xs font-mono tracking-widest text-gray-400 mb-6 uppercase">
           Break it if you can. It still ships.
           <span className="block text-[11px] text-emerald-400/80 mt-1 lowercase font-mono">

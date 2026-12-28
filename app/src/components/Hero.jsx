@@ -174,7 +174,7 @@ export default function Hero({ profileData, onPreloadComplete }) {
         src="/assets/hero_center.png"
         anchorRef={portraitRef}
         play={isMosaicReady}
-        label="Interactive AI/ML Engineer photomosaic portrait"
+        label="Interactive photomosaic portrait of Gaurav Patel, AI/ML Engineer and GenAI Developer in Ahmedabad"
       />
 
       {/* Central Portrait Anchor (Used for bounding calculations & WebGL fallback) */}
@@ -183,7 +183,10 @@ export default function Hero({ profileData, onPreloadComplete }) {
           <img
             ref={portraitRef}
             src="/assets/hero_center.png"
-            alt="Gaurav Patel — AI/ML Engineer Portrait"
+            alt="Gaurav Patel — AI/ML Engineer and GenAI Developer in Ahmedabad"
+            width={896}
+            height={1200}
+            decoding="async"
             className="invisible w-auto max-w-none h-[110vh] md:h-[143vh]"
           />
         </div>
@@ -205,6 +208,9 @@ export default function Hero({ profileData, onPreloadComplete }) {
           </span>
           <span ref={rightWordRef} className="inline-block pl-1 pr-6">
             {displayText.slice(4)}
+          </span>
+          <span className="sr-only">
+            {' '}— Gaurav Patel, AI/ML Engineer and GenAI Developer in Ahmedabad, India
           </span>
         </h1>
 

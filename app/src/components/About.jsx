@@ -32,10 +32,12 @@ const BIO_TEXT_TOKENS = [
   { text: "I'm", highlight: false },
   { text: "Gaurav Patel.", highlight: true, className: "font-bold text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-300" },
   { text: "An", highlight: false },
-  { text: "AI/ML Engineer", highlight: true, className: "text-white font-medium" },
+  { text: "AI/ML Engineer &", highlight: true, className: "text-white font-medium" },
+  { text: "GenAI Developer", highlight: true, className: "text-white font-medium" },
   { text: "and", highlight: false },
   { text: "Computer Science", highlight: false },
-  { text: "undergraduate", highlight: false },
+  { text: "undergraduate in", highlight: false },
+  { text: "Ahmedabad, India,", highlight: true, className: "text-white font-medium" },
   { text: "specializing in building", highlight: false },
   { text: "production-ready Generative AI systems,", highlight: true, className: "text-white font-medium" },
   { text: "RAG architectures,", highlight: true, className: "text-white font-medium" },
@@ -145,7 +147,8 @@ export default function About({ profileData }) {
             <a
               href="/assets/Gaurav_Resume.pdf"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
+              aria-label="Download Gaurav Patel's Resume (PDF)"
               className="mt-6 inline-flex items-center gap-2 px-6 py-2.5 rounded-full border border-white/20 text-xs font-semibold tracking-wider uppercase text-white hover:bg-white hover:text-black transition-all shadow-md focus:outline-none focus:ring-1 focus:ring-white"
             >
               <span>Download CV</span>

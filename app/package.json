@@ -7,7 +7,8 @@
     "dev": "vite --host --port 5000",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "node tests/functional-suite.js"
+    "test": "node tests/functional-suite.js",
+    "test:seo": "node tests/seo-suite.js"
   },
   "dependencies": {
     "gsap": "^3.12.5",

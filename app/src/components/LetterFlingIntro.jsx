@@ -318,7 +318,7 @@ export default function LetterFlingIntro({
 
   return (
     <div ref={containerRef} aria-hidden="true" className="absolute top-0 left-0 opacity-0">
-      <h1 ref={headingRef} className={className}>
+      <div ref={headingRef} role="presentation" className={className}>
         {letters.map((char, idx) => (
           <span
             key={`${char}-${idx}`}
@@ -330,7 +330,7 @@ export default function LetterFlingIntro({
             {char === ' ' ? '\u00A0' : char}
           </span>
         ))}
-      </h1>
+      </div>
       <span ref={dotRef} className={`absolute rounded-full pointer-events-none ${dotClassName}`} />
       <span
         ref={rippleRef}

@@ -1,4 +1,11 @@
+# https://gauravpatel.vercel.app/robots.txt
 User-agent: *
 Allow: /
 
-Sitemap: /sitemap.xml
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+Sitemap: https://gauravpatel.vercel.app/sitemap.xml

@@ -1,5 +1,5 @@
 import React, { useRef } from 'react';
-import { useScrollReveals } from '../utils/animations';
+import { ScrollTrigger, useScrollReveals } from '../utils/animations';
 
 const MILESTONES = [
   {
